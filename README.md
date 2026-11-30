@@ -679,7 +679,7 @@ The original frontend application was enhanced through API migration and the int
 External services are subject to their respective terms of use.
 
 ---
-na hai
+
 **Tourist Location Finder**
 
 Discover amazing places around the world.
