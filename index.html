@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tourist Location Finder</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Tourist Location Finder</h1>
+        <p>Discover amazing places around the world using Foursquare's API</p>
+    </header>
+
+    <div class="search-container">
+
+        <div class="search-row">
+
+            <input
+                type="text"
+                id="locationInput"
+                aria-label="Location"
+                placeholder="Enter a location (e.g., Paris, France)"
+                value="Sibiu, Romania">
+
+            <select id="categorySelect" aria-label="Category">
+
+                <option value="">
+                    All Categories
+                </option>
+
+                <option value="4d4b7105d754a06377d81259">
+                    Landmarks & Outdoors
+                </option>
+
+                <option value="4d4b7104d754a06370d81259">
+                    Arts & Entertainment
+                </option>
+
+                <option value="4bf58dd8d48988d12d941735,4deefb944765f83613cdba6e,4bf58dd8d48988d1f4941735,4bf58dd8d48988d181941735">
+                    Tourist Attractions
+                </option>
+
+                <option value="4bf58dd8d48988d181941735">
+                    Museums
+                </option>
+
+                <option value="4d4b7105d754a06374d81259">
+                    Food & Drinks
+                </option>
+
+                <option value="4d4b7105d754a06378d81259">
+                    Shops
+                </option>
+
+                <option value="4d4b7105d754a06373d81259">
+                    Events
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="search-row">
+
+            <input
+                type="number"
+                id="limitInput"
+                aria-label="Number of results"
+                placeholder="Number of results"
+                value="9"
+                min="1"
+                max="50">
+
+            <button id="searchButton">Search</button>
+
+        </div>
+
+    </div>
+
+    <div id="errorContainer" role="alert"></div>
+
+    <div id="resultsContainer"
+         class="results-container"
+         aria-live="polite">
+
+        <div class="loading">
+            Enter a location and press Search to find tourist attractions
+        </div>
+
+    </div>
+
+    <div id="mapContainer">
+
+        <div class="map-wrapper">
+
+            <button id="mapClose" aria-label="Close map">
+                ✕
+            </button>
+
+            <div id="map"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+    <!-- Application JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
